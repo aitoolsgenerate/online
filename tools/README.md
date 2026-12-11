@@ -8,7 +8,7 @@ The page `ai-tools.html` builds itself from `tools/registry.js`. You do not edit
 
 Status values:
 
-- `"live"`: shows a card with an Open Tool button. With `embed: true` it also gets a live preview and a tab above the preview.
+- `"live"`: shows a card with an Open Tool button. With `embed: true` the card also shows the tool in an iframe.
 - `"soon"`: shows a dashed Coming soon card with no button and nothing embedded.
 
 To launch a coming-soon tool, change its `status` to `"live"` and add `logo`, `url`, `tags` and `embed`.

@@ -24,6 +24,17 @@
  */
 window.AI_TOOLS = [
   {
+    id: "folio-cv",
+    status: "live",
+    name: "FolioCV",
+    category: "Resume & CV",
+    description: "AI resume and CV studio with live A4 templates, bullet point improvement, job tailoring and cover letter drafts.",
+    logo: "images/tools/placeholder.svg",
+    url: "https://aitoolsgenerate.github.io/folio-cv/",
+    github: "https://github.com/aitoolsgenerate/folio-cv",
+    embed: true
+  },
+  {
     id: "postpilot",
     status: "live",
     name: "PostPilot",
