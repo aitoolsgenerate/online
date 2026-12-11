@@ -50,28 +50,23 @@
   /* ---------- Available now: cards ---------- */
   var liveGrid = document.getElementById("live-grid");
   if (liveGrid) {
-    if (live.length === 1) liveGrid.classList.add("single");
     live.forEach(function (tool) {
-      var actions = [link("btn gold sm", "Open Tool →", tool.url, true)];
-      if (tool.embed && embeddable.length > 1) {
-        var b = el("button", { class: "btn ghost sm", type: "button", text: "Preview here" });
-        b.addEventListener("click", function () { selectTool(tool.id, true); });
-        actions.push(b);
-      }
-      if (tool.github) actions.push(link("btn ghost sm", "GitHub", tool.github, true));
+      var links = [link("btn ghost sm", "Open tool →", tool.url, true)];
+      if (tool.github) links.push(link("btn ghost sm", "GitHub", tool.github, true));
 
-      liveGrid.appendChild(el("article", { class: "tool-card", id: "card-" + tool.id }, [
-        el("div", { class: "tool-top" }, [
-          el("div", { class: "tool-logo" }, [logoFor(tool, 64)]),
-          el("div", { class: "tool-head" }, [
+      var frame = tool.embed ? el("div", { class: "frame" }, [
+        el("iframe", { src: tool.url, title: tool.name, allow: "fullscreen; clipboard-write", allowfullscreen: "", loading: "lazy" })
+      ]) : null;
+
+      liveGrid.appendChild(el("article", { class: "game", id: "card-" + tool.id }, [
+        frame,
+        el("div", { class: "info" }, [
+          el("div", { class: "meta" }, [
             el("span", { class: "cat", text: tool.category || "AI Tool" }),
-            el("h3", { text: tool.name }),
-            el("span", { class: "pill live", text: "Live" })
-          ])
-        ]),
-        el("p", { class: "tool-desc", text: tool.description || "" }),
-        (tool.tags && tool.tags.length) ? el("ul", { class: "tags" }, tool.tags.map(function (t) { return el("li", { text: t }); })) : null,
-        el("div", { class: "tool-actions" }, actions)
+            el("h3", { text: tool.name })
+          ]),
+          el("div", { class: "links" }, links)
+        ])
       ]));
     });
     if (!live.length) {
