@@ -5,6 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Sheikhupura AI Computer College: computer courses, AI tools, online learning and student guidance in Sheikhupura, Pakistan.">
 <style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>
+.drop summary { list-style: none; cursor: pointer; font-weight: 600; font-size: 0.92rem; color: var(--muted); padding-block: 6px; }
+.drop summary::-webkit-details-marker { display: none; }
+.drop summary::after { content: " ▾"; }
+.drop summary:hover, .drop[open] summary { color: var(--fg); }
+.drop summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.drop.current summary { color: var(--fg); box-shadow: inset 0 -2px 0 var(--gold); }
+nav .drop { position: relative; }
+.drop-menu { position: absolute; left: 0; top: 100%; z-index: 40; display: grid; min-width: 180px; padding: 8px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
+.mobile-nav .drop summary { font-size: 0.88rem; padding-block: 0; }
+.mobile-nav .drop[open] { width: 100%; }
+.mobile-nav .drop-menu { position: static; margin-top: 6px; }
+.mobile-nav .drop-menu a { padding-block: 8px; }
+</style>
 <title>Sheikhupura AI Computer College</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap">
 <style>
@@ -217,19 +231,17 @@ nav a:hover { color: var(--fg); }
   <div class="wrap">
     <a class="brand" href="#top"><img src="logo.webp" alt="Sheikhupura AI Computer College logo" width="46" height="46"><span>Sheikhupura<br>AI Computer College<small>Learn today. Build tomorrow.</small></span></a>
     <nav aria-label="Main">
+      <a href="#top">Home</a>
       <a href="#about">About</a>
       <a href="#services">Courses</a>
       <a href="#portfolio">Playlists</a>
-      <a href="#ai-websites">AI Websites</a>
-      <a href="ai-games.html">AI Games</a>
-      <a href="ai-website.html">AI Website</a>
-      <a href="ai-tools.html">AI Tools</a>
+      <details class="drop"><summary>AI Services</summary><div class="drop-menu"><a href="ai-website.html">AI Websites</a><a href="ai-games.html">AI Games</a><a href="ai-tools.html">AI Tools</a></div></details>
       <a href="#testimonials">Reviews</a>
       <a href="#contact">Contact</a>
     </nav>
     <a class="btn gold sm" href="#contact">Join now</a>
     <nav class="mobile-nav" aria-label="Sections">
-      <a href="#about">About</a><a href="#services">Courses</a><a href="#portfolio">Playlists</a><a href="#ai-websites">AI Websites</a><a href="ai-games.html">AI Games</a><a href="ai-website.html">AI Website</a><a href="ai-tools.html">AI Tools</a><a href="#testimonials">Reviews</a><a href="#contact">Contact</a>
+      <a href="#top">Home</a><a href="#about">About</a><a href="#services">Courses</a><a href="#portfolio">Playlists</a><details class="drop"><summary>AI Services</summary><div class="drop-menu"><a href="ai-website.html">AI Websites</a><a href="ai-games.html">AI Games</a><a href="ai-tools.html">AI Tools</a></div></details><a href="#testimonials">Reviews</a><a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -418,6 +430,17 @@ nav a:hover { color: var(--fg); }
       btn.textContent = 'Number selected';
     };
     try { navigator.clipboard.writeText('+92 302 4662423').then(done, fallback); } catch (e) { fallback(); }
+  });
+})();
+</script>
+<script>
+(function () {
+  var drops = document.querySelectorAll("details.drop");
+  document.addEventListener("click", function (e) {
+    drops.forEach(function (d) { if (!d.contains(e.target) || e.target.closest(".drop-menu a")) d.open = false; });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") drops.forEach(function (d) { d.open = false; });
   });
 })();
 </script>

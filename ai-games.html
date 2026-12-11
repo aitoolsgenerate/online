@@ -5,6 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="AI Games from Sheikhupura AI Computer College: play browser games made with AI tools, right here on the page.">
 <style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>
+.drop summary { list-style: none; cursor: pointer; font-weight: 600; font-size: 0.92rem; color: var(--muted); padding-block: 6px; }
+.drop summary::-webkit-details-marker { display: none; }
+.drop summary::after { content: " ▾"; }
+.drop summary:hover, .drop[open] summary { color: var(--fg); }
+.drop summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.drop.current summary { color: var(--fg); box-shadow: inset 0 -2px 0 var(--gold); }
+nav .drop { position: relative; }
+.drop-menu { position: absolute; left: 0; top: 100%; z-index: 40; display: grid; min-width: 180px; padding: 8px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
+.mobile-nav .drop summary { font-size: 0.88rem; padding-block: 0; }
+.mobile-nav .drop[open] { width: 100%; }
+.mobile-nav .drop-menu { position: static; margin-top: 6px; }
+.mobile-nav .drop-menu a { padding-block: 8px; }
+</style>
 <title>AI Games | Sheikhupura AI Computer College</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap">
 <style>
@@ -223,19 +237,17 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
   <div class="wrap">
     <a class="brand" href="index.html#top"><img src="logo.webp" alt="Sheikhupura AI Computer College logo" width="46" height="46"><span>Sheikhupura<br>AI Computer College<small>Learn today. Build tomorrow.</small></span></a>
     <nav aria-label="Main">
+      <a href="index.html">Home</a>
       <a href="index.html#about">About</a>
       <a href="index.html#services">Courses</a>
       <a href="index.html#portfolio">Playlists</a>
-      <a href="index.html#ai-websites">AI Websites</a>
-      <a href="ai-games.html" aria-current="page">AI Games</a>
-      <a href="ai-website.html">AI Website</a>
-      <a href="ai-tools.html">AI Tools</a>
+      <details class="drop current"><summary>AI Services</summary><div class="drop-menu"><a href="ai-website.html">AI Websites</a><a href="ai-games.html" aria-current="page">AI Games</a><a href="ai-tools.html">AI Tools</a></div></details>
       <a href="index.html#testimonials">Reviews</a>
       <a href="index.html#contact">Contact</a>
     </nav>
     <a class="btn gold sm" href="index.html#contact">Join now</a>
     <nav class="mobile-nav" aria-label="Sections">
-      <a href="index.html#about">About</a><a href="index.html#services">Courses</a><a href="index.html#portfolio">Playlists</a><a href="index.html#ai-websites">AI Websites</a><a href="ai-games.html" aria-current="page">AI Games</a><a href="ai-website.html">AI Website</a><a href="ai-tools.html">AI Tools</a><a href="index.html#testimonials">Reviews</a><a href="index.html#contact">Contact</a>
+      <a href="index.html">Home</a><a href="index.html#about">About</a><a href="index.html#services">Courses</a><a href="index.html#portfolio">Playlists</a><details class="drop current"><summary>AI Services</summary><div class="drop-menu"><a href="ai-website.html">AI Websites</a><a href="ai-games.html" aria-current="page">AI Games</a><a href="ai-tools.html">AI Tools</a></div></details><a href="index.html#testimonials">Reviews</a><a href="index.html#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -311,5 +323,16 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
 
 <footer class="foot"><div class="wrap"><span>© 2026 Sheikhupura AI Computer College. All rights reserved.</span><a href="#top">Back to top</a></div></footer>
 
+<script>
+(function () {
+  var drops = document.querySelectorAll("details.drop");
+  document.addEventListener("click", function (e) {
+    drops.forEach(function (d) { if (!d.contains(e.target) || e.target.closest(".drop-menu a")) d.open = false; });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") drops.forEach(function (d) { d.open = false; });
+  });
+})();
+</script>
 </body>
 </html>
