@@ -1,0 +1,46 @@
+/*
+ * AI Tools Hub registry.
+ * This is the only file you edit to add a tool to ai-tools.html.
+ *
+ * LIVE TOOL (shows in "Available now" with an Open Tool button and a live preview):
+ *   {
+ *     id: "my-tool",                  // unique, lowercase, no spaces (used in the URL: ai-tools.html#my-tool)
+ *     status: "live",
+ *     name: "My Tool",
+ *     category: "Social Media",
+ *     description: "One or two sentences about what it does.",
+ *     tags: ["AI captions", "Scheduling"],
+ *     logo: "images/tools/my-tool.svg",   // square image, 128x128 or larger
+ *     url: "https://aitoolsgenerate.github.io/my-tool/",
+ *     github: "https://github.com/aitoolsgenerate/my-tool",   // optional
+ *     embed: true,                    // false = no preview here, Open Tool only
+ *     note: "Optional hint shown under the preview."          // optional
+ *   }
+ *
+ * COMING SOON (shows in "Coming soon", no button, nothing embedded):
+ *   { id: "...", status: "soon", name: "...", category: "...", description: "..." }
+ *
+ * To launch a coming-soon tool: change status to "soon" -> "live" and add logo, url and embed.
+ */
+window.AI_TOOLS = [
+  {
+    id: "postpilot",
+    status: "live",
+    name: "PostPilot",
+    category: "Social Media",
+    description: "AI Facebook Page content and scheduling assistant. Create AI captions, apply brand templates, schedule organic posts and add clickable WhatsApp order links.",
+    tags: ["AI captions", "Brand templates", "Scheduling", "WhatsApp links"],
+    logo: "images/tools/postpilot.svg",
+    url: "https://aitoolsgenerate.github.io/post-pilot/",
+    github: "https://github.com/aitoolsgenerate/post-pilot",
+    embed: true,
+    note: "Connecting a Facebook Page opens a sign-in pop-up. If your browser blocks it, allow pop-ups or use Open Full Tool."
+  },
+
+  { id: "ai-image-generator", status: "soon", name: "AI Image Generator", category: "Design", description: "Turn a short prompt into images for posts, ads and product pages." },
+  { id: "ai-facebook-ads-generator", status: "soon", name: "AI Facebook Ads Generator", category: "Advertising", description: "Write ad headlines, primary text and calls to action for Facebook campaigns." },
+  { id: "ai-instagram-post-generator", status: "soon", name: "AI Instagram Post Generator", category: "Social Media", description: "Create Instagram captions and hashtag sets that match your brand." },
+  { id: "ai-business-content-generator", status: "soon", name: "AI Business Content Generator", category: "Content", description: "Draft business posts, announcements and promotional copy in minutes." },
+  { id: "ai-product-description-generator", status: "soon", name: "AI Product Description Generator", category: "E-Commerce", description: "Generate clear product titles and descriptions for Amazon, Shopify and Daraz." },
+  { id: "ai-whatsapp-sales-assistant", status: "soon", name: "AI WhatsApp Sales Assistant", category: "Sales", description: "Prepare quick, polite replies and order messages for WhatsApp customers." }
+];
