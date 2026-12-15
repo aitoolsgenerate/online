@@ -220,6 +220,8 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
 .games { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .game { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; min-width: 0; display: grid; grid-template-rows: auto 1fr; box-shadow: var(--shadow); }
 .game .frame { position: relative; width: 100%; aspect-ratio: 16 / 9; background: var(--navy); }
+.game a.frame { display: block; }
+.game .frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .game .frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
 .game .info { padding: 16px 20px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 14px; }
 .game .meta { display: grid; gap: 4px; min-width: 0; }
@@ -266,9 +268,9 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
     <div class="wrap">
       <div class="games">
       <article class="game">
-        <div class="frame">
-          <iframe src="https://aitoolsgenerate.github.io/tracksuit-online-shopping/" title="Tracksuit Online Shopping" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="lazy"></iframe>
-        </div>
+        <a class="frame" href="https://aitoolsgenerate.github.io/tracksuit-online-shopping/" target="_blank" rel="noopener noreferrer" aria-label="Open Tracksuit Online Shopping website">
+          <img src="images/websites/tracksuit-online-shopping.webp" alt="Tracksuit Online Shopping website preview" width="1200" height="675" loading="lazy">
+        </a>
         <div class="info">
           <div class="meta"><span class="cat">Online Store</span><h3>Tracksuit Online Shopping</h3></div>
           <div class="links">
@@ -279,9 +281,9 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
       </article>
 
       <article class="game">
-        <div class="frame">
-          <iframe src="https://aitoolsgenerate.github.io/sports-shoes/" title="Sports Shoes" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="lazy"></iframe>
-        </div>
+        <a class="frame" href="https://aitoolsgenerate.github.io/sports-shoes/" target="_blank" rel="noopener noreferrer" aria-label="Open Sports Shoes website">
+          <img src="images/websites/sports-shoes.webp" alt="Sports Shoes website preview" width="1200" height="675" loading="lazy">
+        </a>
         <div class="info">
           <div class="meta"><span class="cat">Online Store</span><h3>Sports Shoes</h3></div>
           <div class="links">
@@ -292,9 +294,9 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
       </article>
 
       <article class="game">
-        <div class="frame">
-          <iframe src="https://aitoolsgenerate.github.io/premium-laptop-earbuds/" title="Premium Laptop and Earbuds" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="lazy"></iframe>
-        </div>
+        <a class="frame" href="https://aitoolsgenerate.github.io/premium-laptop-earbuds/" target="_blank" rel="noopener noreferrer" aria-label="Open Premium Laptop and Earbuds website">
+          <img src="images/websites/premium-laptop-earbuds.webp" alt="Premium Laptop and Earbuds website preview" width="1200" height="675" loading="lazy">
+        </a>
         <div class="info">
           <div class="meta"><span class="cat">Online Store</span><h3>Premium Laptop and Earbuds</h3></div>
           <div class="links">
@@ -305,9 +307,9 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
       </article>
 
       <article class="game">
-        <div class="frame">
-          <iframe src="https://aitoolsgenerate.github.io/luxury-perfumes-store/" title="Luxury Perfumes Store" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="lazy"></iframe>
-        </div>
+        <a class="frame" href="https://aitoolsgenerate.github.io/luxury-perfumes-store/" target="_blank" rel="noopener noreferrer" aria-label="Open Luxury Perfumes Store website">
+          <img src="images/websites/luxury-perfumes-store.webp" alt="Luxury Perfumes Store website preview" width="1200" height="675" loading="lazy">
+        </a>
         <div class="info">
           <div class="meta"><span class="cat">Online Store</span><h3>Luxury Perfumes Store</h3></div>
           <div class="links">
@@ -318,9 +320,9 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
       </article>
 
       <article class="game">
-        <div class="frame">
-          <iframe src="https://aitoolsgenerate.github.io/smart-watch/" title="Smart Watch" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="lazy"></iframe>
-        </div>
+        <a class="frame" href="https://aitoolsgenerate.github.io/smart-watch/" target="_blank" rel="noopener noreferrer" aria-label="Open Smart Watch website">
+          <img src="images/websites/smart-watch.webp" alt="Smart Watch website preview" width="1200" height="675" loading="lazy">
+        </a>
         <div class="info">
           <div class="meta"><span class="cat">Product Website</span><h3>Smart Watch</h3></div>
           <div class="links">
@@ -331,9 +333,9 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
       </article>
 
       <article class="game">
-        <div class="frame">
-          <iframe src="https://aitoolsgenerate.github.io/aivideoeditor/" title="AI Video Editor" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="lazy"></iframe>
-        </div>
+        <a class="frame" href="https://aitoolsgenerate.github.io/aivideoeditor/" target="_blank" rel="noopener noreferrer" aria-label="Open AI Video Editor website">
+          <img src="images/websites/aivideoeditor.webp" alt="AI Video Editor website preview" width="1200" height="675" loading="lazy">
+        </a>
         <div class="info">
           <div class="meta"><span class="cat">AI Tool</span><h3>AI Video Editor</h3></div>
           <div class="links">
@@ -344,9 +346,9 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
       </article>
 
       <article class="game">
-        <div class="frame">
-          <iframe src="https://aitoolsgenerate.github.io/headphone-pc/" title="Headphone PC" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="lazy"></iframe>
-        </div>
+        <a class="frame" href="https://aitoolsgenerate.github.io/headphone-pc/" target="_blank" rel="noopener noreferrer" aria-label="Open Headphone PC website">
+          <img src="images/websites/headphone-pc.webp" alt="Headphone PC website preview" width="1200" height="675" loading="lazy">
+        </a>
         <div class="info">
           <div class="meta"><span class="cat">Product Website</span><h3>Headphone PC</h3></div>
           <div class="links">
@@ -356,8 +358,34 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
         </div>
       </article>
 
+      <article class="game">
+        <a class="frame" href="https://250dollarshop.github.io/hassan-artificial-jewellery/" target="_blank" rel="noopener noreferrer" aria-label="Open Hassan AI Artificial Jewellery website">
+          <img src="images/websites/hassan-artificial-jewellery.webp" alt="Hassan AI Artificial Jewellery website preview" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="info">
+          <div class="meta"><span class="cat">Online Store</span><h3>Hassan AI Artificial Jewellery</h3></div>
+          <div class="links">
+            <a class="btn ghost sm" href="https://250dollarshop.github.io/hassan-artificial-jewellery/" target="_blank" rel="noopener noreferrer">Open website →</a>
+            <a class="btn ghost sm" href="https://github.com/250dollarshop/hassan-artificial-jewellery" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="game">
+        <a class="frame" href="https://250dollarshop.github.io/prime-computer-accessories/" target="_blank" rel="noopener noreferrer" aria-label="Open Prime Computer Accessories website">
+          <img src="images/websites/prime-computer-accessories.webp" alt="Prime Computer Accessories website preview" width="1200" height="675" loading="lazy">
+        </a>
+        <div class="info">
+          <div class="meta"><span class="cat">Online Store</span><h3>Prime Computer Accessories</h3></div>
+          <div class="links">
+            <a class="btn ghost sm" href="https://250dollarshop.github.io/prime-computer-accessories/" target="_blank" rel="noopener noreferrer">Open website →</a>
+            <a class="btn ghost sm" href="https://github.com/250dollarshop/prime-computer-accessories" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+      </article>
+
       <!-- To add a website: copy one <article class="game"> block above, paste it here,
-           then change the iframe src, the title and the two links. -->
+           then change the image (or iframe src), the title and the two links. -->
       </div>
     </div>
   </section>
