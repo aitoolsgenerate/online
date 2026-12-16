@@ -48,6 +48,18 @@ window.AI_TOOLS = [
     note: "Connecting a Facebook Page opens a sign-in pop-up. If your browser blocks it, allow pop-ups or use Open Full Tool."
   },
 
+  {
+    id: "code-biz-ai-studio",
+    status: "live",
+    name: "Coding for Kids",
+    category: "Kids Coding",
+    description: "Learn Python through fun 2D puzzle games with 7 step-by-step levels and a Python Explorer certificate.",
+    tags: ["Python", "Games", "Certificate"],
+    logo: "images/tools/placeholder.svg",
+    url: "https://aitoolsgenerate.github.io/code-biz-ai-studio/",
+    embed: true
+  },
+
   { id: "ai-image-generator", status: "soon", name: "AI Image Generator", category: "Design", description: "Turn a short prompt into images for posts, ads and product pages." },
   { id: "ai-facebook-ads-generator", status: "soon", name: "AI Facebook Ads Generator", category: "Advertising", description: "Write ad headlines, primary text and calls to action for Facebook campaigns." },
   { id: "ai-instagram-post-generator", status: "soon", name: "AI Instagram Post Generator", category: "Social Media", description: "Create Instagram captions and hashtag sets that match your brand." },
