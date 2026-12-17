@@ -64,6 +64,20 @@ window.AI_TOOLS = [
     embed: true
   },
 
+  {
+    id: "ai-python-learning-school",
+    status: "live",
+    name: "AI Python Learning School",
+    category: "Learning",
+    description: "Learn Python from beginner to advanced with interactive coding, real projects, AI and data science basics.",
+    tags: ["Python", "Interactive coding", "AI", "Certificates"],
+    logo: "images/tools/placeholder.svg",
+    image: "images/tools/ai-python-learning-school-preview.webp",
+    url: "https://aitoolsgenerate.github.io/ai-python-learning-school/",
+    github: "https://github.com/aitoolsgenerate/ai-python-learning-school",
+    embed: true
+  },
+
   { id: "ai-image-generator", status: "soon", name: "AI Image Generator", category: "Design", description: "Turn a short prompt into images for posts, ads and product pages." },
   { id: "ai-facebook-ads-generator", status: "soon", name: "AI Facebook Ads Generator", category: "Advertising", description: "Write ad headlines, primary text and calls to action for Facebook campaigns." },
   { id: "ai-instagram-post-generator", status: "soon", name: "AI Instagram Post Generator", category: "Social Media", description: "Create Instagram captions and hashtag sets that match your brand." },
