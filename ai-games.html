@@ -220,6 +220,8 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
 .games { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .game { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; min-width: 0; display: grid; grid-template-rows: auto 1fr; box-shadow: var(--shadow); }
 .game .frame { position: relative; width: 100%; aspect-ratio: 16 / 9; background: var(--navy); }
+.game a.frame { display: block; }
+.game .frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .game .frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
 .game .info { padding: 16px 20px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 14px; }
 .game .meta { display: grid; gap: 4px; min-width: 0; }
@@ -265,9 +267,9 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
     <div class="wrap">
       <div class="games">
       <article class="game">
-        <div class="frame">
-          <iframe src="https://aitoolsgenerate.github.io/baby-game/" title="Baby Game" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="lazy"></iframe>
-        </div>
+        <a class="frame" href="https://aitoolsgenerate.github.io/baby-game/" target="_blank" rel="noopener noreferrer" aria-label="Play Baby Game">
+          <img src="images/games/baby-game.webp" alt="Baby Game preview" width="1200" height="675" loading="lazy">
+        </a>
         <div class="info">
           <div class="meta"><span class="cat">Kids Game</span><h3>Baby Game</h3></div>
           <a class="btn ghost sm" href="https://aitoolsgenerate.github.io/baby-game/" target="_blank" rel="noopener noreferrer">Play / Open in new tab →</a>
@@ -275,9 +277,9 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
       </article>
 
       <article class="game">
-        <div class="frame">
-          <iframe src="https://aitoolsgenerate.github.io/jungle-adventure-run-3d/" title="Jungle Adventure Run 3D" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="lazy"></iframe>
-        </div>
+        <a class="frame" href="https://aitoolsgenerate.github.io/jungle-adventure-run-3d/" target="_blank" rel="noopener noreferrer" aria-label="Play Jungle Adventure Run 3D">
+          <img src="images/games/jungle-adventure-run-3d.webp" alt="Jungle Adventure Run 3D preview" width="1200" height="675" loading="lazy">
+        </a>
         <div class="info">
           <div class="meta"><span class="cat">3D Adventure</span><h3>Jungle Adventure Run 3D</h3></div>
           <a class="btn ghost sm" href="https://aitoolsgenerate.github.io/jungle-adventure-run-3d/" target="_blank" rel="noopener noreferrer">Play / Open in new tab →</a>
@@ -285,9 +287,9 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
       </article>
 
       <article class="game">
-        <div class="frame">
-          <iframe src="https://aitoolsgenerate.github.io/baby-racing-game/" title="Baby Racing Game" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="lazy"></iframe>
-        </div>
+        <a class="frame" href="https://aitoolsgenerate.github.io/baby-racing-game/" target="_blank" rel="noopener noreferrer" aria-label="Play Baby Racing Game">
+          <img src="images/games/baby-racing-game.webp" alt="Baby Racing Game preview" width="1200" height="675" loading="lazy">
+        </a>
         <div class="info">
           <div class="meta"><span class="cat">Racing Game</span><h3>Baby Racing Game</h3></div>
           <a class="btn ghost sm" href="https://aitoolsgenerate.github.io/baby-racing-game/" target="_blank" rel="noopener noreferrer">Play / Open in new tab →</a>
@@ -295,9 +297,9 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
       </article>
 
       <article class="game">
-        <div class="frame">
-          <iframe src="https://aitoolsgenerate.github.io/online/neon-tennis.html" title="Neon Tennis" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="lazy"></iframe>
-        </div>
+        <a class="frame" href="https://aitoolsgenerate.github.io/online/neon-tennis.html" target="_blank" rel="noopener noreferrer" aria-label="Play Neon Tennis">
+          <img src="images/games/neon-tennis.webp" alt="Neon Tennis preview" width="1200" height="675" loading="lazy">
+        </a>
         <div class="info">
           <div class="meta"><span class="cat">Kids Game</span><h3>Neon Tennis</h3></div>
           <a class="btn ghost sm" href="https://aitoolsgenerate.github.io/online/neon-tennis.html" target="_blank" rel="noopener noreferrer">Play / Open in new tab →</a>
@@ -305,9 +307,9 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
       </article>
 
       <article class="game">
-        <div class="frame">
-          <iframe src="https://aitoolsgenerate.github.io/Snake-Master-3D/" title="Snake Master 3D" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="lazy"></iframe>
-        </div>
+        <a class="frame" href="https://aitoolsgenerate.github.io/Snake-Master-3D/" target="_blank" rel="noopener noreferrer" aria-label="Play Snake Master 3D">
+          <img src="images/games/snake-master-3d.webp" alt="Snake Master 3D preview" width="1200" height="675" loading="lazy">
+        </a>
         <div class="info">
           <div class="meta"><span class="cat">Kids Game</span><h3>Snake Master 3D</h3></div>
           <a class="btn ghost sm" href="https://aitoolsgenerate.github.io/Snake-Master-3D/" target="_blank" rel="noopener noreferrer">Play / Open in new tab →</a>
@@ -315,7 +317,7 @@ nav a[aria-current="page"], .mobile-nav a[aria-current="page"] { color: var(--fg
       </article>
 
       <!-- To add a game: copy one <article class="game"> block above, paste it here,
-           then change the iframe src, the title and the Play link. -->
+           then change the image (images/games/), the title and the Play link. -->
       </div>
     </div>
   </section>
