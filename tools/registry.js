@@ -11,6 +11,7 @@
  *     description: "One or two sentences about what it does.",
  *     tags: ["AI captions", "Scheduling"],
  *     logo: "images/tools/my-tool.svg",   // square image, 128x128 or larger
+ *     image: "images/tools/my-tool-preview.webp",   // optional preview picture; shown on the card instead of the live iframe, and links to url
  *     url: "https://aitoolsgenerate.github.io/my-tool/",
  *     github: "https://github.com/aitoolsgenerate/my-tool",   // optional
  *     embed: true,                    // false = no preview here, Open Tool only
@@ -30,6 +31,7 @@ window.AI_TOOLS = [
     category: "Resume & CV",
     description: "AI resume and CV studio with live A4 templates, bullet point improvement, job tailoring and cover letter drafts.",
     logo: "images/tools/placeholder.svg",
+    image: "images/tools/folio-cv-preview.webp",
     url: "https://aitoolsgenerate.github.io/folio-cv/",
     github: "https://github.com/aitoolsgenerate/folio-cv",
     embed: true
@@ -42,6 +44,7 @@ window.AI_TOOLS = [
     description: "AI Facebook Page content and scheduling assistant. Create AI captions, apply brand templates, schedule organic posts and add clickable WhatsApp order links.",
     tags: ["AI captions", "Brand templates", "Scheduling", "WhatsApp links"],
     logo: "images/tools/postpilot.svg",
+    image: "images/tools/postpilot-preview.webp",
     url: "https://aitoolsgenerate.github.io/post-pilot/",
     github: "https://github.com/aitoolsgenerate/post-pilot",
     embed: true,
@@ -56,6 +59,7 @@ window.AI_TOOLS = [
     description: "Learn Python through fun 2D puzzle games with 7 step-by-step levels and a Python Explorer certificate.",
     tags: ["Python", "Games", "Certificate"],
     logo: "images/tools/placeholder.svg",
+    image: "images/tools/code-biz-ai-studio-preview.webp",
     url: "https://aitoolsgenerate.github.io/code-biz-ai-studio/",
     embed: true
   },

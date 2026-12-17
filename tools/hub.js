@@ -54,7 +54,9 @@
       var links = [link("btn ghost sm", "Open tool →", tool.url, true)];
       if (tool.github) links.push(link("btn ghost sm", "GitHub", tool.github, true));
 
-      var frame = tool.embed ? el("div", { class: "frame" }, [
+      var frame = tool.image ? el("a", { class: "frame shot", href: tool.url, target: "_blank", rel: "noopener noreferrer", "aria-label": "Open " + tool.name }, [
+        el("img", { src: tool.image, alt: tool.name + " preview", width: "720", height: "1280", loading: "lazy" })
+      ]) : tool.embed ? el("div", { class: "frame" }, [
         el("iframe", { src: tool.url, title: tool.name, allow: "fullscreen; clipboard-write", allowfullscreen: "", loading: "lazy" })
       ]) : null;
 
